@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AmazeClone - Online Shopping</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+  
+    <!-- ===== 1. HEADER ===== -->
+    <header class="navbar">
+      <a href="#" class="logo">Amaze<span>Clone</span></a>
+  
+      <div class="nav-item">
+        <small>Deliver to</small>
+        <b>Meerut 250001</b>
+      </div>
+  
+      <form class="search-box" id="search-form">
+        <select>
+          <option>All</option>
+          <option>Electronics</option>
+          <option>Fashion</option>
+        </select>
+        <input type="text" id="search-input" placeholder="Search products on AmazeClone">
+        <button type="submit">Search</button>
+      </form>
+  
+      <div class="nav-item"><small>Welcome</small><b>My Profile</b></div>
+      <div class="nav-item"><small>Track</small><b>My Orders</b></div>
+      <div class="nav-item cart"><span class="count" id="cart-count">0</span><b>Cart</b></div>
+    </header>
+  
+    <!-- ===== 2. SUB MENU ===== -->
+    <nav class="subnav">
+      <a href="#">All</a>
+      <a href="#">Today's Deals</a>
+      <a href="#">Mobiles</a>
+      <a href="#">Electronics</a>
+      <a href="#">Fashion</a>
+      <a href="#">Books</a>
+    </nav>
+  
+    <!-- ===== 3. HERO BANNER ===== -->
+    <section class="hero">
+      <div>
+        <h1 id="hero-title">Mega Festive Sale</h1>
+        <p id="hero-text">Up to 70% off on top brands.</p>
+        <a href="#" class="btn">Shop Now</a>
+      </div>
+    </section>
+  
+    <main class="container">
+  
+      <!-- ===== 4. CATEGORY CARDS ===== -->
+      <div class="card-grid">
+        <div class="card">
+          <h2>Electronics</h2>
+          <div class="img c1">Headphones</div>
+          <a href="#">See more</a>
+        </div>
+        <div class="card">
+          <h2>Fashion for You</h2>
+          <div class="img c2">Clothing</div>
+          <a href="#">See more</a>
+        </div>
+        <div class="card">
+          <h2>Home &amp; Kitchen</h2>
+          <div class="img c3">Furniture</div>
+          <a href="#">Explore all</a>
+        </div>
+        <div class="card">
+          <h2>Join AmazeClone today</h2>
+          <button class="signin-btn">Create free profile</button>
+        </div>
+      </div>
+  
+      <!-- ===== 5. DEAL OF THE DAY ===== -->
+      <div class="deals">
+        <h2>Deal of the Day</h2>
+        <div class="deal-row">
+          <div class="product">
+            <div class="img c4">Smart Watch</div>
+            <p class="title">Smart Watch with Heart Rate Monitor</p>
+            <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9734; (2,431)</p>
+            <p class="price">&#8377;1,999 <del>&#8377;3,999</del></p>
+            <button>Add to Cart</button>
+          </div>
+          <div class="product">
+            <div class="img c5">Speaker</div>
+            <p class="title">Portable Bluetooth Speaker 20W</p>
+            <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9733; (5,120)</p>
+            <p class="price">&#8377;1,499 <del>&#8377;2,999</del></p>
+            <button>Add to Cart</button>
+          </div>
+          <div class="product">
+            <div class="img c6">Backpack</div>
+            <p class="title">Laptop Backpack Water Resistant</p>
+            <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9734; (1,876)</p>
+            <p class="price">&#8377;799 <del>&#8377;1,599</del></p>
+            <button>Add to Cart</button>
+          </div>
+          <div class="product">
+            <div class="img c7">Sneakers</div>
+            <p class="title">Men's Running Shoes Lightweight</p>
+            <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9734; (3,290)</p>
+            <p class="price">&#8377;1,299 <del>&#8377;2,499</del></p>
+            <button>Add to Cart</button>
+          </div>
+  
+        </div>
+        <p class="no-result hidden" id="no-result">No product found. Try another word.</p>
+      </div>
+    </main>
+  
+    <!-- ===== 6. FOOTER ===== -->
+    <a href="#" class="back-top">Back to top</a>
+  
+    <footer class="footer">
+      <div class="footer-links">
+        <div>
+          <h4>Get to Know Us</h4>
+          <a href="#">About Us</a>
+          <a href="#">Careers</a>
+        </div>
+        <div>
+          <h4>Connect with Us</h4>
+          <a href="#">Facebook</a>
+          <a href="#">Instagram</a>
+        </div>
+        <div>
+          <h4>Make Money with Us</h4>
+          <a href="#">Sell on AmazeClone</a>
+          <a href="#">Advertise</a>
+        </div>
+        <div>
+          <h4>Let Us Help You</h4>
+          <a href="#">Your Profile</a>
+          <a href="#">Help</a>
+        </div>
+      </div>
+      <p class="copy">&copy; 2026 AmazeClone - Minor Project by Akram</p>
+    </footer>
+  
+    <script src="script.js"></script>
+  </body>
+  </html>
